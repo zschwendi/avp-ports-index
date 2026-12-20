@@ -84,3 +84,7 @@ Apps for Apple Vision Pro from the curator of this index.
 ---
 
 Curated by trevorbilt · [trevorbilt.com](https://trevorbilt.com)
+
+## License for new contributions
+
+Zach Schwendiman's new original tooling contributions in this repository use the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE-MITNC). Upstream material keeps its existing terms.
